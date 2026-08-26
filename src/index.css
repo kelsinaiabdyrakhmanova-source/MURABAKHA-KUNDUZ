@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.font-display {
+  font-family: 'Unbounded', -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-luxury-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-ui {
+  font-family: 'Manrope', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+

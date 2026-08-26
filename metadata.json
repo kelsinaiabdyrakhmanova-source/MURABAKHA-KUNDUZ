@@ -1,0 +1,6 @@
+{
+  "name": "Күндүз Мурабаха - Авто жана Кыймылсыз Мүлк",
+  "description": "Шарият талаптарына ылайык Мурабаха келишими менен автоунааларды жана кыймылсыз мүлктү бөлүп төлөөгө берүүчү заманбап платформа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
